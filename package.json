@@ -1,0 +1,27 @@
+{
+  "name": "rag-news-chatbot-backend",
+  "version": "1.0.0",
+  "description": "Backend for the RAG News Chatbot",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "ingest": "node scripts/ingest.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.14.1",
+    "@qdrant/js-client-rest": "^1.9.0",
+    "axios": "^1.7.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-html-parser": "^6.1.13",
+    "redis": "^4.6.15",
+    "uuid": "^10.0.0",
+    "xml2js": "^0.6.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
